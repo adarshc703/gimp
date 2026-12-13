@@ -1,0 +1,6 @@
+{
+  "name": "GIMP Studio",
+  "description": "Native Android raster image manipulation studio with layers, blend modes, brushes, selections, and filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
